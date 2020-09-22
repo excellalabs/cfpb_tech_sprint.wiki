@@ -11,4 +11,4 @@ CFPB_monetary: https://www.kaggle.com/rokusu/cfpb-monetary
 
 Leankit board: https://excellaconsulting.leankit.com/board/1294171882
 
-Excella GitLab: https://gitlab.com/excellaco
+Excella GitLab Sprout ML: https://gitlab.com/excellaco/sproutml
