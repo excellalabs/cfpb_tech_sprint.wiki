@@ -11,6 +11,6 @@ CFPB_monetary: https://www.kaggle.com/rokusu/cfpb-monetary
 
 Leankit board: https://excellaconsulting.leankit.com/board/1294171882
 
-GitLab Sprout ML: https://gitlab.com/excellaco/sproutml  
+GitLab Sprout ML: https://gitlab.com/excellaco/applications/sproutml  
   
 PowerPoint presentation: https://github.com/excellaco/cfpb_tech_sprint/blob/master/Excella-CFPB-Challenge-v1.pptx
