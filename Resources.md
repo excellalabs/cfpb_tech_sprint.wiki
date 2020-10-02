@@ -13,4 +13,4 @@ Leankit board: https://excellaconsulting.leankit.com/board/1294171882
 
 GitLab Sprout ML: https://gitlab.com/excellaco/sproutml  
   
-PowerPoint presentation: https://excellaco-my.sharepoint.com/:p:/r/personal/josef_hapli_excella_com/_layouts/15/guestaccess.aspx?e=yrOs9h&share=ETFEQuHHDEdGueiZ6uJmCNsBLrCudLgMZ-37tN2ROfvndQ
+PowerPoint presentation: https://github.com/excellaco/cfpb_tech_sprint/blob/master/Excella-CFPB-Challenge-v1.pptx
