@@ -26,8 +26,8 @@ Recognize similarities in docs. We can leverage knowledge from other groups who 
 * Will not use OCR solution  
   
 ### Other notes  
-* CFPD has a database of complaints, and only keep it visible for a short time.  
-* CFPD can script putting a report through.  
+* CFPB has a database of complaints, and only keep it visible for a short time.  
+* CFPB can script putting a report through.  
 * KEYWORD: Use "inaccurate information" not "fraud"  
   
 ### Timeline 
